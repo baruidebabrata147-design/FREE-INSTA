@@ -1,0 +1,6 @@
+{
+  "name": "Free Insta",
+  "description": "Mobile-first social media app with feeds, vertical Reels, messaging, milestone verification badges, follow system, notifications, multi-language support, and admin moderation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
