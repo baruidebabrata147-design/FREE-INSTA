@@ -7,7 +7,7 @@ plugins {
   alias(libs.plugins.secrets)
   alias(libs.plugins.google.services)
 }
-
+id("com.google.gms.google-services")
 android {
   namespace = "com.example"
   compileSdk { version = release(37) { minorApiLevel = 0 } }
